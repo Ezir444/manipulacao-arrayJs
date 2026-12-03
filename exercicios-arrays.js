@@ -4,7 +4,7 @@ const filaAtendimento = ["Mariana","Felipe","Larissa"];
 
 filaAtendimento.push("Rodrigo");
 let excluido = filaAtendimento.shift(0);
-console.log(`Atendido: ${excluido}\nPróximos a serem atendidos ${filaAtendimento[1]},${filaAtendimento[2]}`);
+console.log(`Atendido: ${excluido}\nPróximos a serem atendidos ${filaAtendimento[0]} , ${filaAtendimento[1]} , ${filaAtendimento[2]}`);
 
 console.log("Atividade 1.2: Pilha de Tarefas");
 const tarefas = ["Lavar louça","Estudar JS"];
@@ -59,3 +59,15 @@ console.log(`Mouse gamer esta na posição ${posicao}`);
 console.log("Atividade 4.1: Fechamento de Carrinho de Compras");
 const carrinho = [49.90,120.00,15.50,89.90];
 
+const totalCarrinho = carrinho.reduce((acumulador,itemAtual) => {
+    return acumulador + itemAtual;
+},0);
+
+console.log(`valor no carrinho: ${totalCarrinho.toFixed(2)}`);
+
+console.log("Atividade 4.2: Pipeline de Vendas Premium");
+const pedidos = [30,150,45,200,80,500];
+
+const pedidosFiltrados = pedidos.filter(pedido => pedido >= 100).map(pedido => pedido  - (pedido*0.05)).reduce((acumulador,item) => acumulador + item,0 );
+
+console.log(`Total de cashback acumulado: ${pedidosFiltrados}`)
