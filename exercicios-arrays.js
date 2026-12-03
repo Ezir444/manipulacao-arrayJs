@@ -68,6 +68,6 @@ console.log(`valor no carrinho: ${totalCarrinho.toFixed(2)}`);
 console.log("Atividade 4.2: Pipeline de Vendas Premium");
 const pedidos = [30,150,45,200,80,500];
 
-const pedidosFiltrados = pedidos.filter(pedido => pedido >= 100).map(pedido => pedido  - (pedido*0.05)).reduce((acumulador,item) => acumulador + item,0 );
+const pedidosFiltrados = pedidos.filter(pedido => pedido >= 100).map(pedido => pedido*0.05).reduce((acumulador,item) => acumulador + item,0 );
 
 console.log(`Total de cashback acumulado: ${pedidosFiltrados}`)
