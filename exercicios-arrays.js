@@ -35,11 +35,27 @@ console.log(salarioReajustado)
 console.log("Atividade 2.3: Crachás em Caixa Alta");
 const nomes = ["carlos","ana","pedro"];
 
-const nomesMaisculos = nomes.map(nome => nome.toUpperCase())
-console.log(nomesMaisculos)
+const nomesMaisculos = nomes.map(nome => nome.toUpperCase());
+console.log(nomesMaisculos);
 
-console.log("Atividade 3.1: Notas de Corte")
-const notasEscolares = [5.5,8.0,4.0,9.5,6.5,7.0]
+console.log("Atividade 3.1: Notas de Corte");
+const notasEscolares = [5.5,8.0,4.0,9.5,6.5,7.0];
 
-const aprovados = notasEscolares.filter(n => n >= 7.0)
-console.log(aprovados)
+const aprovados = notasEscolares.filter(n => n >= 7.0);
+console.log(aprovados);
+
+console.log("Atividade 3.2: Busca de Administrador");
+const cargos = ["estudante","monitor","coordenador","professor"];
+
+const primeiroCargo = cargos.find(c => c.length >= 9);
+console.log(primeiroCargo);
+
+console.log("Atividade 3.3: Posição no inventário");
+const produtos = ["Monitor","Teclado","Mouse Gamer","Headset"];
+
+const posicao = produtos.findIndex(p => p === "Mouse Gamer");
+console.log(`Mouse gamer esta na posição ${posicao}`);
+
+console.log("Atividade 4.1: Fechamento de Carrinho de Compras");
+const carrinho = [49.90,120.00,15.50,89.90];
+
