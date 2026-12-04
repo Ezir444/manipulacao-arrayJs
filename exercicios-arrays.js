@@ -3,13 +3,13 @@ console.log("Atividade 1.1: Fila de Banco");
 const filaAtendimento = ["Mariana","Felipe","Larissa"];
 
 filaAtendimento.push("Rodrigo");
-let excluido = filaAtendimento.shift(0);
+let excluido = filaAtendimento.shift();
 console.log(`Atendido: ${excluido}\nPróximos a serem atendidos ${filaAtendimento[0]} , ${filaAtendimento[1]} , ${filaAtendimento[2]}`);
 
 console.log("Atividade 1.2: Pilha de Tarefas");
 const tarefas = ["Lavar louça","Estudar JS"];
 
-tarefas.push("Responder e-mails urgentes");
+tarefas.unshift("Responder e-mails urgentes");
 tarefas.pop();
 console.log(`Total de tarefas restantes ${tarefas.length}`);
 
@@ -29,7 +29,7 @@ emails.forEach((email,index) => {
 console.log("Atividade 2.2: Reajuste Salarial");
 const salarios = [2200,3100,1850,4500];
 
-const salarioReajustado = salarios.map(salario => (salario * 0.1) + salario);
+const salarioReajustado = salarios.map(salario => ((salario * 0.1) + salario).toFixed(2));
 console.log(salarioReajustado)
 
 console.log("Atividade 2.3: Crachás em Caixa Alta");
@@ -47,7 +47,7 @@ console.log(aprovados);
 console.log("Atividade 3.2: Busca de Administrador");
 const cargos = ["estudante","monitor","coordenador","professor"];
 
-const primeiroCargo = cargos.find(c => c.length >= 9);
+const primeiroCargo = cargos.find(c => c.length > 9);
 console.log(primeiroCargo);
 
 console.log("Atividade 3.3: Posição no inventário");
